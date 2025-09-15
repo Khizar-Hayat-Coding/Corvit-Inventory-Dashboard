@@ -1,0 +1,245 @@
+ItemID,Room,ItemName,Category,IsConsumable,Quantity,Condition,AddedBy
+1,Cisco Hybrid Room 1,LED (Ecostar),Electronics,Yes,1,Ok,Hassan
+2,Cisco Hybrid Room 1,White Board,Furniture,No,1,Ok,Ammar
+3,Cisco Hybrid Room 1,Teacher Desk,Furniture,No,1,Ok,
+4,Cisco Hybrid Room 1,Student Desk,Furniture,No,3,Ok,Zahran
+5,Cisco Hybrid Room 1,Wall Clock,Miscellaneous,No,1,Ok,Hassan
+6,Cisco Hybrid Room 1,Rack,Furniture,No,1,Ok,Zahran
+7,Cisco Hybrid Room 1,Cupboard,Furniture,No,1,Ok,Noman
+8,Cisco Hybrid Room 1,AC (Dawlance) 1.5 Ton,Electronics,Yes,1,Ok,Noman
+9,Cisco Hybrid Room 1,AC (General) 1 Ton,Electronics,Yes,1,Ok,
+10,Cisco Hybrid Room 1,Ceiling Fans,Electronics,Yes,4,Ok,Ammar
+11,Cisco Hybrid Room 1,Chairs,Furniture,No,53,Ok,Noman
+12,Cisco Hybrid Room 1,LED Lights,Electronics,Yes,9,Ok,Hassan
+13,Cisco Hybrid Room 1,Cameras,Electronics,Yes,2,Ok,Ammar
+14,Cisco Hybrid Room 1,Curtain,Miscellaneous,No,2,Ok,Zahran
+15,Cisco Hybrid Room 1,Access Point (Ruijie),Accessories,Yes,1,Standby,Hassan
+16,Cisco Hybrid Room 1,Router 1,Accessories,Yes,1,Ok,
+17,Cisco Hybrid Room 1,Router 2,Accessories,Yes,1,Ok,Ammar
+18,Cisco Hybrid Room 1,Router 3,Accessories,Yes,1,Ok,Hassan
+19,Cisco Hybrid Room 1,Router 4,Accessories,Yes,1,Ok,Zahran
+20,Cisco Hybrid Room 1,Router 5,Accessories,Yes,1,Ok,Ammar
+21,Cisco Hybrid Room 1,Router 6,Accessories,Yes,1,Ok,Hassan
+22,Cisco Hybrid Room 1,Router 7,Accessories,Yes,1,Ok,Noman
+23,Cisco Hybrid Room 1,Router 8,Accessories,Yes,1,Ok,
+24,Cisco Hybrid Room 1,Router 9,Accessories,Yes,1,Ok,Hassan
+25,Cisco Hybrid Room 1,Router 10,Accessories,Yes,1,Ok,Zahran
+26,Cisco Hybrid Room 1,Switch 1,Accessories,Yes,1,Ok,Ammar
+27,Cisco Hybrid Room 1,Switch 2,Accessories,Yes,1,Ok,Hassan
+28,Cisco Hybrid Room 1,Switch 3,Accessories,Yes,1,Ok,Noman
+29,Cisco Hybrid Room 1,Switch 4,Accessories,Yes,1,Ok,Ammar
+30,Cisco Hybrid Room 2,LED (SAMSUNG),Electronics,Yes,1,Ok,Hassan
+31,Cisco Hybrid Room 2,White Board,Furniture,No,1,Ok,Zahran
+32,Cisco Hybrid Room 2,Teacher Desk,Furniture,No,1,Ok,Ammar
+33,Cisco Hybrid Room 2,Student Desk,Furniture,No,3,Ok,Noman
+34,Cisco Hybrid Room 2,Wall Clock,Miscellaneous,No,1,Ok,Hassan
+35,Cisco Hybrid Room 2,Rack,Furniture,No,1,Ok,Ammar
+36,Cisco Hybrid Room 2,Desktop,Accessories,Yes,11,Standby,Hassan
+37,Cisco Hybrid Room 2,AC (Dawlance) 1.5 Ton,Electronics,Yes,1,Ok,Noman
+38,Cisco Hybrid Room 2,AC (General) 1 Ton,Electronics,Yes,1,Ok,Ammar
+39,Cisco Hybrid Room 2,Ceiling Fans,Electronics,Yes,4,Ok,Zahran
+40,Cisco Hybrid Room 2,Chairs,Furniture,No,34,Ok,Hassan
+41,Cisco Hybrid Room 2,LED Lights,Electronics,Yes,6,Ok,Ammar
+42,Cisco Hybrid Room 2,Cameras,Electronics,Yes,2,Ok,Noman
+43,Cisco Hybrid Room 2,Curtain,Miscellaneous,No,2,Ok,Hassan
+44,Cisco Hybrid Room 2,Access Point (Ruijie),Accessories,Yes,1,Ok,Ammar
+45,Cisco Hybrid Room 2,COMPUTER SCREEN,Accessories,Yes,1,Standby,Zahran
+46,Cisco Hybrid Room 2,ROUTER 1,Accessories,Yes,1,Ok,Hassan
+47,Cisco Hybrid Room 2,ROUTER 2,Accessories,Yes,1,Ok,Noman
+48,Cisco Hybrid Room 2,ROUTER 3,Accessories,Yes,1,Ok,Ammar
+49,Cisco Hybrid Room 3,LED (SAMSUNG),Electronics,Yes,1,Ok,Hassan
+50,Cisco Hybrid Room 3,White Board,Furniture,No,1,Ok,Ammar
+51,Cisco Hybrid Room 3,Teacher Desk,Furniture,No,1,Ok,Noman
+52,Cisco Hybrid Room 3,C.P.U,Accessories,Yes,1,Standby,Zahran
+53,Cisco Hybrid Room 3,Wall Clock,Miscellaneous,No,1,Ok,Hassan
+54,Cisco Hybrid Room 3,AC (HAIER) 1Ton,Electronics,Yes,1,Ok,Ammar
+55,Cisco Hybrid Room 3,AC (General) 1 Ton,Electronics,Yes,1,Ok,Noman
+56,Cisco Hybrid Room 3,Ceiling Fans,Electronics,Yes,4,Ok,Hassan
+57,Cisco Hybrid Room 3,Chairs,Furniture,No,46,Ok,Ammar
+58,Cisco Hybrid Room 3,LED Lights,Electronics,Yes,9,Ok,Zahran
+59,Cisco Hybrid Room 3,Cameras,Electronics,Yes,2,Ok,Hassan
+60,Cisco Hybrid Room 3,Access Point,Accessories,Yes,1,Ok,Noman
+61,Cisco Hybrid Room 3,Switch1,Accessories,Yes,1,Ok,Ammar
+62,Cisco Hybrid Room 3,Teacher Chair,Furniture,No,1,Ok,Hassan
+63,Cisco Hybrid Room 3,Wall Clock,Miscellaneous,No,1,Ok,Zahran
+64,Cisco Hybrid Room 4,LED (HAIER),Electronics,Yes,1,Ok,Ammar
+65,Cisco Hybrid Room 4,White Board,Furniture,No,1,Ok,Noman
+66,Cisco Hybrid Room 4,Teacher Desk,Furniture,No,1,Ok,Noman
+67,Cisco Hybrid Room 4,Student chair,Furniture,No,25,Ok,Noman
+68,Cisco Hybrid Room 4,Wall Clock,Miscellaneous,No,1,Ok,Zahran
+69,Cisco Hybrid Room 4,Rack,Furniture,No,1,Ok,
+70,Cisco Hybrid Room 4,Desktop System(CPU),Accessories,Yes,1,Standby,Noman
+71,Cisco Hybrid Room 4,AC (haier) 1 Ton,Electronics,Yes,1,Ok,Ammar
+72,Cisco Hybrid Room 4,AC (General) 1 Ton,Electronics,Yes,1,Ok,Hassan
+73,Cisco Hybrid Room 4,Ceiling Fans,Electronics,Yes,5,Ok,Zahran
+74,Cisco Hybrid Room 4,Laptops,Accessories,Yes,8,Ok,Ammar
+75,Cisco Hybrid Room 4,LED Lights,Electronics,Yes,9,Ok,Noman
+76,Cisco Hybrid Room 4,Cameras,Electronics,Yes,2,Ok,Hassan
+77,Cisco Hybrid Room 4,Curtain,Miscellaneous,No,1,Ok,Ammar
+78,Cisco Hybrid Room 4,Access Point,Accessories,Yes,1,Ok,Zahran
+79,Cisco Hybrid Room 4,Teacher Chair,Furniture,No,1,Ok,Hassan
+80,Cisco Hybrid Room 4,Cupboard,Furniture,No,1,Ok,Noman
+81,Cisco Hybrid Room 4,Server1,Accessories,Yes,1,Standby,Ammar
+82,Cisco Hybrid Room 4,Server2,Accessories,Yes,1,Ok,Hassan
+83,Cisco Hybrid Room 4,Server3,Accessories,Yes,1,Ok,Zahran
+84,Cisco Hybrid Room 4,Switch1,Accessories,Yes,1,Ok,
+85,Cisco Hybrid Room 4,Switch2,Accessories,Yes,1,Ok,Noman
+86,Cisco Hybrid Room 4,Router1,Accessories,Yes,1,Ok,Hassan
+87,Cisco Hybrid Room 4,Router2,Accessories,Yes,1,Ok,Ammar
+88,Cisco Hybrid Room 5,LED (HAIER),Electronics,Yes,1,Ok,Zahran
+89,Cisco Hybrid Room 5,White Board,Furniture,No,1,Ok,
+90,Cisco Hybrid Room 5,Teacher Desk,Furniture,No,1,Ok,Noman
+91,Cisco Hybrid Room 5,Student Desk,Furniture,No,18,Ok,Ammar
+92,Cisco Hybrid Room 5,Wall Clock,Miscellaneous,No,1,Ok,Hassan
+93,Cisco Hybrid Room 5,Presentatiom Desk,Furniture,No,1,Ok,Zahran
+94,Cisco Hybrid Room 5,Student Chair,Furniture,No,67,Ok,Ammar
+95,Cisco Hybrid Room 5,AC (Orient) 1.5 Ton,Electronics,Yes,2,Ok,Noman
+96,Cisco Hybrid Room 5,Teacher Chair,Furniture,No,1,Ok,
+97,Cisco Hybrid Room 5,Ceiling Fans,Electronics,Yes,8,Ok,Ammar
+98,Cisco Hybrid Room 5,Speaker,Electronics,Yes,2,Ok,Zahran
+99,Cisco Hybrid Room 5,LED Lights,Electronics,Yes,28,Ok,Hassan
+100,Cisco Hybrid Room 5,Router Board,Accessories,Yes,1,Standby,Noman
+101,Cisco Hybrid Room 5,Access Point(Huwaei),Accessories,Yes,1,Ok,Ammar
+102,Cisco Hybrid Room 5,Access Point(Ruijie),Accessories,Yes,1,Ok,Hassan
+103,Cisco Hybrid Room 5,Remote,Miscellaneous,No,1,Ok,Zahran
+104,Cisco Hybrid Room 5,Cameras,Electronics,Yes,3,Ok,Ammar
+105,Computer Lab 1,LED (TCL),Electronics,Yes,1,Ok,Noman
+106,Computer Lab 1,White Board,Furniture,No,2,Ok,Hassan
+107,Computer Lab 1,Teacher Table,Furniture,No,1,Ok,Ammar
+108,Computer Lab 1,Teacher chair,Furniture,No,1,Ok,Zahran
+109,Computer Lab 1,Wall Fan,Electronics,Yes,2,Ok,Hassan
+110,Computer Lab 1,AC(Green Air) 1 Ton,Electronics,Yes,1,Ok,Noman
+111,Computer Lab 1,Student Chair,Furniture,No,20,Ok,Ammar
+112,Computer Lab 1,CPU,Accessories,Yes,1,Standby,Hassan
+113,Computer Lab 1,Cameras,Electronics,Yes,3,Ok,Zahran
+114,Computer Lab 1,Ceiling Fans,Electronics,Yes,3,Ok,Ammar
+115,Computer Lab 1,Dustbin,Miscellaneous,No,1,Ok,Noman
+116,Computer Lab 1,LED Lights,Electronics,Yes,3,Ok,Hassan
+117,Computer Lab 1,Laptops,Accessories,Yes,33,Ok,Ammar
+118,Computer Lab 2,LED Lights,Electronics,Yes,6,Ok,Zahran
+119,Computer Lab 2,White Board,Furniture,No,1,Ok,Hassan
+120,Computer Lab 2,Teacher Desk,Furniture,No,2,Ok,Noman
+121,Computer Lab 2,Wall Fan,Electronics,Yes,1,Ok,Ammar
+122,Computer Lab 2,Stabilizer,Electronics,Yes,1,Ok,Hassan
+123,Computer Lab 2,Student Chair,Furniture,No,13,Ok,Zahran
+124,Computer Lab 2,Fridge (Refrigerator),Electronics,Yes,1,Ok,Ammar
+125,Computer Lab 2,Teacher Chair,Furniture,No,1,Ok,Noman
+126,Computer Lab 2,Ceiling Fans,Electronics,Yes,3,Ok,Hassan
+127,Computer Lab 2,Desktop System(CPU),Accessories,Yes,1,Standby,Ammar
+128,Computer Lab 2,Side Table(File Rack),Furniture,No,1,Ok,Zahran
+129,Computer Lab 2,Laptops,Accessories,Yes,28,Ok,Hassan
+130,Computer Lab 2,Tripod,Miscellaneous,No,1,Ok,Noman
+131,Computer Lab 2,Cameras,Electronics,Yes,1,Ok,Ammar
+132,Computer Lab 2,Screen,Accessories,Yes,1,Ok,Hassan
+133,Computer Lab 2,Mouse,Accessories,Yes,1,,Zahran
+134,Computer Lab 2,LED(DELL),Electronics,Yes,1,Ok,Ammar
+135,Computer Lab 2,Keyboard,Accessories,Yes,1,Ok,Noman
+136,Office,Ceiling Lights,Electronics,Yes,6,Ok,Ammar
+137,Office,Record Room,Furniture,No,1,Ok,Ammar
+138,Office,Monitors,Accessories,Yes,13,Standby,Ammar
+139,Office,Mattress,Furniture,No,2,Ok,Noman
+140,Office,Pillows,Miscellaneous,No,2,Ok,Noman
+141,Office,Pedestal Fan,Electronics,Yes,1,Ok,Ammar
+142,Office,Computer System,Accessories,Yes,6,Ok,Ammar
+143,Office,Desk with file Cabinet,Furniture,No,7,Ok,Ammar
+144,Office,Ceiling Fans,Electronics,Yes,1,Ok,Ammar
+145,Office,Cameras,Electronics,Yes,1,Ok,Ammar
+146,Office,Teacher Chair,Furniture,No,7,Ok,Hassan
+147,Principal Office,LED (TCL),Electronics,Yes,1,Ok,Ammar
+148,Principal Office,Printer Table,Furniture,No,1,Ok,Zahran
+149,Principal Office,Teacher Desk,Furniture,No,1,Ok,Hassan
+150,Principal Office,Wall Fan,Electronics,Yes,1,Ok,Noman
+151,Principal Office,Wall Clock,Miscellaneous,No,1,Ok,Ammar
+152,Principal Office,Sofa Set (4 seater),Furniture,No,1,Ok,Hassan
+153,Principal Office,Printer (Canon),Electronics,Yes,1,Ok,Zahran
+154,Principal Office,Teacher Chair,Furniture,No,1,Ok,Ammar
+155,Principal Office,Ceiling Fans,Electronics,Yes,1,Ok,Noman
+156,Principal Office,LED lights,Electronics,Yes,4,Ok,Hassan
+157,Principal Office,Side Table(Coffee Table),Furniture,No,2,Ok,Ammar
+158,Principal Office,Remote,Miscellaneous,No,1,Ok,Zahran
+159,Principal Office,AC (Dawalance) 1 Ton,Electronics,Yes,1,Ok,Hassan
+160,Principal Office,Camera,Electronics,Yes,1,Ok,Noman
+161,Principal Office,Laptop,Accessories,Yes,1,Ok,Ammar
+162,Principal Office,Mouse,Accessories,Yes,2,Ok,Hassan
+163,Principal Office,CPU,Accessories,Yes,1,Standby,Zahran
+164,Principal Office,Keyboard,Accessories,Yes,1,Ok,Ammar
+165,Principal Office,Decoration Plant,Miscellaneous,No,1,Ok,Noman
+166,HOD Office,Notice Board,Furniture,No,1,Ok,Hassan
+167,HOD Office,Study Table,Furniture,No,1,Ok,Ammar
+168,HOD Office,Teacher Desk,Furniture,No,2,Ok,Zahran
+169,HOD Office,Wall Fan,Electronics,Yes,1,Ok,Hassan
+170,HOD Office,Wall Clock,Miscellaneous,No,1,Ok,Noman
+171,HOD Office,Sofa Set (4 seater),Furniture,No,1,Ok,Ammar
+172,HOD Office,Desktop System,Accessories,Yes,1,Ok,Hassan
+173,HOD Office,Chair (Office),Furniture,No,5,Ok,Zahran
+174,HOD Office,Ceiling Fans,Electronics,Yes,1,Ok,Ammar
+175,HOD Office,LED lights,Electronics,Yes,4,Ok,Noman
+176,HOD Office,Camera,Electronics,Yes,1,Ok,Hassan
+177,HOD Office,Laptop,Accessories,Yes,1,Ok,Ammar
+178,Conference Room,AC (Dawalance) 2 Ton,Electronics,Yes,1,Ok,Zahran
+179,Conference Room,Conference Table,Furniture,No,1,Ok,Hassan
+180,Conference Room,Window Curtain,Miscellaneous,No,1,Ok,Noman
+181,Conference Room,LED (Dawlance),Electronics,Yes,1,Ok,Ammar
+182,Conference Room,Wall Clock,Miscellaneous,No,1,Ok,Hassan
+183,Conference Room,Dustbin,Miscellaneous,No,1,Ok,Zahran
+184,Conference Room,LIGHTS (yellow),Electronics,Yes,5,Ok,Ammar
+185,Conference Room,Chairs (Office),Furniture,No,10,Ok,Noman
+186,Conference Room,Ceiling Fan,Electronics,Yes,1,Ok,Hassan
+187,Conference Room,LED lights,Electronics,Yes,10,Ok,Ammar
+188,Conference Room,Camera,Electronics,Yes,1,Ok,Zahran
+189,Admission Desk,Laptop,Accessories,Yes,3,Ok,Hassan
+190,Admission Desk,Teacher Desk,Furniture,No,2,Ok,Noman
+191,Admission Desk,Student Chair,Furniture,No,2,Ok,Ammar
+192,Admission Desk,Wall Clock,Miscellaneous,No,1,Ok,Hassan
+193,Admission Desk,Dustbin,Miscellaneous,No,1,Ok,Zahran
+194,Admission Desk,Chairs (Office),Furniture,No,3,Ok,Ammar
+195,Admission Desk,LED lights,Electronics,Yes,4,Ok,Noman
+196,Admission Desk,Camera,Electronics,Yes,1,Ok,Hassan
+197,Information Desk,Stand AC,Electronics,Yes,1,Ok,Ammar
+198,Information Desk,Teacher Chair,Furniture,No,3,Ok,Zahran
+199,Information Desk,Printer,Electronics,Yes,1,Ok,Hassan
+200,Information Desk,LED,Electronics,Yes,1,Ok,Noman
+201,Information Desk,PTCL phone,Electronics,Yes,1,Ok,Ammar
+202,Information Desk,Camera,Electronics,Yes,1,Ok,Hassan
+203,Information Desk,LIGHTS (yellow),Electronics,Yes,4,Ok,Zahran
+204,Information Desk,Chairs (Student),Furniture,No,3,Ok,Ammar
+205,Information Desk,Ceiling Fan,Electronics,Yes,2,Ok,Noman
+206,Information Desk,LED lights,Electronics,Yes,4,Ok,Hassan
+207,Information Desk,Laptop,Accessories,Yes,3,Ok,Ammar
+208,Information Desk,Wireless phone,Electronics,Yes,1,Ok,Zahran
+209,Accounts,simple cubard,Furniture,No,1,Ok,Hassan
+210,Accounts,Teacher Chair,Furniture,No,2,Ok,Hassan
+211,Accounts,Teacher desk,Furniture,No,2,Ok,Hassan
+212,Accounts,Study Table,Furniture,No,1,Ok,Hassan
+213,Accounts,Wall fan,Electronics,Yes,1,Ok,Hassan
+214,Accounts,Camera,Electronics,Yes,1,Ok,Hassan
+215,Accounts,Sofa set,Furniture,No,4,Ok,Hassan
+216,Accounts,Chairs (Student),Furniture,No,2,Ok,Hassan
+217,Accounts,Ceiling Fan,Electronics,Yes,1,Ok,Hassan
+218,Accounts,LED lights,Electronics,Yes,4,Ok,Hassan
+219,Staff Room,Matress,Furniture,No,2,Ok,Hassan
+220,Staff Room,Roof Fan,Electronics,Yes,1,Ok,Noman
+221,Staff Room,Roof Light,Electronics,Yes,6,Ok,Ammar
+222,Staff Room,Camera,Electronics,Yes,1,Ok,Hassan
+223,Staff Room,Desk,Furniture,No,7,Ok,Zahran
+224,Staff Room,Chairs,Furniture,No,7,Ok,Ammar
+225,Staff Room,Cub Board,Furniture,No,7,,Noman
+226,Staff Room,Monitors,Accessories,Yes,19,Standby,Hassan
+227,Staff Room,Files,Furniture,No,23,Ok,Ammar
+228,Staff Room,Fan Remote,Miscellaneous,No,1,Ok,Zahran
+229,Staff Room,Laptop,Accessories,Yes,1,Standby,Hassan
+230,Staff Room,Pillows,Miscellaneous,No,2,Ok,Noman
+231,Staff Room,Chithai,Furniture,No,1,Ok,Ammar
+232,IT Store,Stand Fan,Electronics,Yes,1,Ok,Hassan
+233,IT Store,Battery,Electronics,Yes,4,Ok,Hassan
+234,IT Store,UPS,Electronics,Yes,1,Ok,Ammar
+235,IT Store,Microwave Oven,Electronics,Yes,1,,Hassan
+236,IT Store,Lcd,Electronics,Yes,1,Ok,Hassan
+237,IT Store,Roof Light,Electronics,Yes,1,Ok,Ammar
+238,IT Store,Sockets,Electronics,Yes,5,Ok,Zahran
+239,IT Store,Bracket Fan,Electronics,Yes,1,Standby,Hassan
+240,IT Store,Keyboard,Accessories,Yes,37,Ok,Ammar
+241,IT Store,CPU,Accessories,Yes,42,Ok,Noman
+242,IT Store,Monitors,Accessories,Yes,13,Standby,Hassan
+243,IT Store,Projectors,Electronics,Yes,2,Ok,Ammar
+244,IT Store,Laptops,Accessories,Yes,6,Ok,Zahran
